@@ -1,0 +1,31 @@
+import {
+  hero,
+  logo,
+  logo_mark as logoMark,
+  press_bi as pressBi,
+  press_elite as pressElite,
+  press_cut as pressCut,
+  step1,
+  step2,
+  step3,
+  anxiety,
+  depression,
+  sofa,
+  chair,
+  office,
+  ali,
+  inperson,
+  virtual,
+  blog_kids1 as kids1,
+  blog_couples as blogCouples,
+  blog_neuro as blogNeuro,
+  blog_neuro2 as blogNeuro2,
+  blog_neuro3 as blogNeuro3,
+  blog_uptown as blogUptown,
+} from "./assets-inline";
+
+export const img = {
+  hero, logo, logoMark, pressBi, pressElite, pressCut, step1, step2, step3,
+  anxiety, depression, sofa, chair, office, ali, inperson, virtual, kids1,
+  blogCouples, blogNeuro, blogNeuro2, blogNeuro3, blogUptown,
+};
